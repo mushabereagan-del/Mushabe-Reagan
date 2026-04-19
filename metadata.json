@@ -1,0 +1,8 @@
+{
+  "name": "MedConnect",
+  "description": "An Uber-style platform connecting patients with specialized doctors for online and physical consultations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
